@@ -111,3 +111,27 @@ içerir. Mağaza linkleri ve yol tek dosyada: `src/config/egoractive.mjs`.
 - **QR kodlar**: `npm run qr` (temel) veya `npm run qr -- salon-afisi`
   (kampanya, `?k=salon-afisi`). Çıktı: `public/qr/`.
 - Config'te mağaza linki/ID değişirse hem siteyi hem worker'ı yeniden deploy et.
+
+---
+
+## Egoractive antrenör sunumu (`/games/egoractive/antrenor`) — gizli
+
+Sunum herkese açık değildir; yalnızca anahtarlı linkle açılır:
+`https://egoragames.com/games/egoractive/antrenor?t=<anahtar>`.
+Anahtarsız/yanlış anahtarlı istek sitenin normal 404 sayfasını görür.
+
+- **Worker:** `workers/egoractive-sunum`. Sunum HTML'i worker'ın içine bayt bayt
+  gömülür. Repo herkese açık olduğu için HTML (`private/`) **git'e girmez**.
+- **Sunumu güncelle:** `scripts/update-egoractive-sunum.sh --deploy`
+  (kaynak: `egoractive/docs/sunum/egoractive_antrenor_sunumu.html`, SHA-256'yı yazar).
+- **Anahtarlar:** Worker secret'ı `ACCESS_TOKENS`, biçim `etiket:anahtar,etiket2:anahtar2`.
+  ```bash
+  openssl rand -base64 24 | tr '+/' '-_' | tr -d '='   # yeni anahtar
+  cd workers/egoractive-sunum && npx wrangler secret put ACCESS_TOKENS
+  ```
+  Bir kişinin erişimini kapatmak için onun anahtarını listeden çıkarıp secret'ı
+  yeniden kaydet; o anahtarla bırakılmış çerezler de geçersiz olur.
+- **Erişim log'ları:** Cloudflare → Workers → `egoractive-sunum` → Logs
+  (`sunum_erisim`: izin, kişi etiketi, link/çerez).
+- Yerel deneme: `workers/egoractive-sunum/.dev.vars` içine
+  `ACCESS_TOKENS="yerel:deneme"` yazıp `npx wrangler dev`.

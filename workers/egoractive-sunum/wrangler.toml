@@ -1,0 +1,23 @@
+name = "egoractive-sunum"
+main = "src/index.ts"
+compatibility_date = "2025-01-01"
+
+# Sunum yalnızca egoragames.com üzerinden, linkteki anahtarla açılır.
+# workers.dev / önizleme adresleri kapalı: anahtar kontrolü atlanamasın.
+workers_dev = false
+preview_urls = false
+
+routes = [
+  { pattern = "egoragames.com/games/egoractive/antrenor*", zone_name = "egoragames.com" }
+]
+
+# Sunum HTML'i gzip'lenmiş olarak (ArrayBuffer) worker'a gömülür.
+# private/ klasörü git'e girmez (repo herkese açık). Güncelleme:
+#   scripts/update-egoractive-sunum.sh
+[[rules]]
+type = "Data"
+globs = ["**/*.html.gz"]
+fallthrough = false
+
+[observability]
+enabled = true

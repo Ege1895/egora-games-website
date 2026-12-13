@@ -1,0 +1,4 @@
+# Sunum içeriği gizli: repo herkese açık olduğu için asla commit edilmez.
+/private/
+# Yerel geliştirme anahtarları
+.dev.vars
