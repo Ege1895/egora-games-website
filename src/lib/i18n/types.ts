@@ -152,6 +152,18 @@ export type Dictionary = {
     adminTextBefore: string;
     adminTextAfter: string;
   };
+  appDownload: {
+    eyebrow: string;
+    title: string; // contains {app} placeholder
+    description: string;
+    storesHeading: string;
+    appStoreBadgeAlt: string;
+    googlePlayBadgeAlt: string;
+    qrHeading: string;
+    qrDescription: string;
+    qrAlt: string;
+    detailsLink: string;
+  };
   notFound: {
     eyebrow: string;
     title: string;

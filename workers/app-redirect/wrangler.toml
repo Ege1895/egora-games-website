@@ -1,0 +1,14 @@
+name = "egora-app-redirect"
+main = "src/index.ts"
+compatibility_date = "2025-01-01"
+
+# Yol değişirse src/config/egoractive.mjs içindeki DOWNLOAD_PATH ile birlikte güncelle.
+# Desen sonundaki * "?k=..." ve "/indir/" varyasyonlarını kapsar; worker yalnızca
+# tam yolu işler, gerisini olduğu gibi GitHub Pages'e geçirir.
+routes = [
+  { pattern = "egoragames.com/games/egoractive/indir*", zone_name = "egoragames.com" }
+]
+
+# Kampanya log'ları (qr_redirect) Cloudflare dashboard'da Workers Logs altında görünür.
+[observability]
+enabled = true

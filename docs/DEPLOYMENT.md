@@ -88,3 +88,26 @@ Cloudflare dashboard → **SSL/TLS** → **Overview**:
   `public/CNAME` dosyasının `egoragames.com` içerdiğinden emin ol.
 - **Site eski haliyle görünüyor:** Cloudflare cache'i temizle (Caching →
   Configuration → Purge Everything) veya birkaç dakika bekle.
+
+---
+
+## Egoractive QR yönlendirmesi (`/games/egoractive/indir`)
+
+Basılı QR kodlar `https://egoragames.com/games/egoractive/indir` adresini
+içerir. Mağaza linkleri ve yol tek dosyada: `src/config/egoractive.mjs`.
+
+- **Sayfa** (masaüstü/yedek): normal site build'inin parçası, `main` push'uyla
+  GitHub Pages'e çıkar.
+- **Worker** (`workers/app-redirect`): iPhone/Android'i 302 ile doğrudan
+  mağazaya yollar. Ayrı deploy edilir:
+
+  ```bash
+  cd workers/app-redirect && npm install && npx wrangler deploy
+  ```
+
+  Önce sayfayı yayına al: Worker masaüstü isteklerini GitHub Pages'e geçirir.
+  Kampanya log'ları: Cloudflare → Workers → `egora-app-redirect` → Logs
+  (`qr_redirect` olayı, `kaynak` + `platform`).
+- **QR kodlar**: `npm run qr` (temel) veya `npm run qr -- salon-afisi`
+  (kampanya, `?k=salon-afisi`). Çıktı: `public/qr/`.
+- Config'te mağaza linki/ID değişirse hem siteyi hem worker'ı yeniden deploy et.

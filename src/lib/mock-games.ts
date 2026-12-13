@@ -1,4 +1,8 @@
 import { Game } from "@/types";
+import {
+  APP_STORE_URL as EGORACTIVE_APP_STORE_URL,
+  PLAY_STORE_URL as EGORACTIVE_PLAY_STORE_URL,
+} from "@/config/egoractive.mjs";
 
 export const GAMES: Game[] = [
   {
@@ -183,11 +187,9 @@ export const GAMES: Game[] = [
       },
     ],
     storeLinks: [
-      { label: "App Store", url: "https://apps.apple.com/us/app/egoractive/id6802342121" },
-      {
-        label: "Google Play",
-        url: "https://play.google.com/store/apps/details?id=com.egoragames.egoractive&pcampaignid=web_share",
-      },
+      // Linkler tek kaynaktan: src/config/egoractive.mjs
+      { label: "App Store", url: EGORACTIVE_APP_STORE_URL },
+      { label: "Google Play", url: EGORACTIVE_PLAY_STORE_URL },
     ],
   },
 ];

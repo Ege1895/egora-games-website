@@ -235,6 +235,20 @@ export const tr: Dictionary = {
     adminTextAfter:
       " adresine göndererek iletebilirsiniz; talebiniz makul bir süre içinde işleme alınır.",
   },
+  appDownload: {
+    eyebrow: "Uygulamayı indir",
+    title: "{app}'i indirin",
+    description:
+      "Spor salonları ve PT stüdyoları için yönetim uygulaması: üyeler, paketler, ders takvimi ve gelişim takibi tek yerde.",
+    storesHeading: "Mağazadan indirin",
+    appStoreBadgeAlt: "App Store'dan İndirin",
+    googlePlayBadgeAlt: "Google Play'den Alın",
+    qrHeading: "Telefonunuzla okutun",
+    qrDescription:
+      "Kamerayı QR koda tutun; telefonunuza uygun mağaza otomatik olarak açılır.",
+    qrAlt: "Egoractive indirme sayfasının QR kodu",
+    detailsLink: "Uygulama hakkında daha fazlası",
+  },
   notFound: {
     eyebrow: "404",
     title: "Sayfa bulunamadı",

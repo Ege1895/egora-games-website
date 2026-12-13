@@ -235,6 +235,20 @@ export const en: Dictionary = {
       "There is currently no self-service option in the app to fully delete gym admin accounts and gym data. You can send your request to ",
     adminTextAfter: " and it will be processed within a reasonable time.",
   },
+  appDownload: {
+    eyebrow: "Get the app",
+    title: "Download {app}",
+    description:
+      "The management app for gyms and personal-training studios: members, packages, class calendar and progress tracking in one place.",
+    storesHeading: "Get it on your store",
+    appStoreBadgeAlt: "Download on the App Store",
+    googlePlayBadgeAlt: "Get it on Google Play",
+    qrHeading: "Scan with your phone",
+    qrDescription:
+      "Point your camera at the QR code and the right store for your phone opens automatically.",
+    qrAlt: "QR code for the Egoractive download page",
+    detailsLink: "Learn more about the app",
+  },
   notFound: {
     eyebrow: "404",
     title: "Page not found",
