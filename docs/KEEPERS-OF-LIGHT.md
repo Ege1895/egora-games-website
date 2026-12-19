@@ -10,7 +10,7 @@ Build, çevrimdışı çalışabilmek için yerel Geist fontlarını ve Webpack 
 
 ## Görseller
 
-Banner ve ikon, Unity projesinin `Assets/_Project/Art/Brand/logo_keepers.png` ve `Assets/_Project/Art/UI/Shell/Map/Cities/city_art_london.png` dosyalarından hazırlandı. Londra çizimi ve oyun logosu görsel olarak incelendi. Bunlar oyun ekran görüntüsü değildir. Yayın için onaylı oynanış ekran görüntüsü doğrulanmadığından galeri gösterilmez. Görsellerin nihai yayın onayı ayrıca alınmalıdır.
+İkon, Unity projesinin `Assets/_Project/Art/Brand/logo_keepers.png` ve `Assets/_Project/Art/UI/Shell/Map/Cities/city_art_london.png` dosyalarından hazırlandı. Banner ve sosyal paylaşım görseli kullanıcı tarafından sağlanan yeni Keepers Of Light görselinden hazırlandı. Londra çizimi ve oyun logosu görsel olarak incelendi. Bunlar oyun ekran görüntüsü değildir. Yayın için onaylı oynanış ekran görüntüsü doğrulanmadığından galeri gösterilmez. Görsellerin nihai yayın onayı ayrıca alınmalıdır.
 
 ## Yayın öncesi
 
