@@ -1,14 +1,19 @@
 import information from "./keepers-information.json";
 import type { Locale } from "@/lib/i18n/types";
 
-export const keeperTopics = ["support", "privacy-policy", "account-deletion"] as const;
+export const keeperTopics = ["support", "privacy-policy", "account-deletion", "terms"] as const;
 export type KeeperTopic = typeof keeperTopics[number];
 export const keeperLabels: Record<KeeperTopic, Record<Locale, string>> = {
+  terms: { en: "Terms of Service", tr: "Hizmet Şartları" },
   support: { en: "Support", tr: "Destek" },
   "privacy-policy": { en: "Privacy Policy", tr: "Gizlilik Politikası" },
   "account-deletion": { en: "Account Deletion", tr: "Hesap Silme" },
 };
 export const keeperDescriptions: Record<KeeperTopic, Record<Locale, string>> = {
+  terms: {
+    en: "Read the terms of service for Keepers Of Light gameplay, accounts and purchases.",
+    tr: "Keepers Of Light oyun kullanımı, hesaplar ve satın almalar için hizmet şartlarını okuyun.",
+  },
   support: {
     en: "Get help with Keepers Of Light puzzles, saved progress, purchases and account questions.",
     tr: "Keepers Of Light bulmacaları, kayıtlı ilerleme, satın almalar ve hesap soruları için destek alın.",

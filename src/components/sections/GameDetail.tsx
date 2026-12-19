@@ -176,6 +176,14 @@ export function GameDetail({ game }: { game: Game }) {
               {locale === "en" ? "Account Deletion" : "Hesap Silme"}
             </a>
           )}
+          {game.slug === "keepers-of-light" && (
+            <a
+              href={`/games/${game.slug}/terms/${locale}/`}
+              className="transition-colors hover:text-foreground"
+            >
+              {locale === "en" ? "Terms of Service" : "Hizmet Şartları"}
+            </a>
+          )}
         </Container>
       </section>
     </main>

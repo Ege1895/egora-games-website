@@ -2,7 +2,7 @@ import { copyFile, readFile, writeFile } from "node:fs/promises";
 
 // Keep existing store URLs available as directory indexes on GitHub Pages.
 const pages = {
-  "keepers-of-light": ["support", "privacy-policy", "account-deletion"],
+  "keepers-of-light": ["support", "privacy-policy", "account-deletion", "terms"],
   nublox: ["support", "privacy-policy"],
   "the-process": ["support", "privacy-policy"],
   egoractive: ["support", "privacy-policy"],
