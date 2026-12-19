@@ -6,6 +6,28 @@ import {
 
 export const GAMES: Game[] = [
   {
+    slug: "keepers-of-light",
+    title: "Keepers Of Light",
+    tagline: { en: "Guide the light, restore the cities.", tr: "Işığa yön ver, şehirleri yeniden aydınlat." },
+    description: {
+      en: "Guide beams of light through intricate puzzles, restore landmarks and explore cities around the world in Keepers Of Light, a mobile puzzle adventure.",
+      tr: "Keepers Of Light'ta ışık huzmelerini karmaşık bulmacalardan geçir, simgesel yapıları yeniden aydınlat ve dünyanın farklı şehirlerini keşfet.",
+    },
+    coverImage: "/images/games/keepers-of-light/icon.png",
+    bannerImage: "/images/games/keepers-of-light/banner.jpg",
+    ogImage: "/images/games/keepers-of-light/og-image.jpg",
+    screenshots: { en: [], tr: [] },
+    genre: { en: "Light Puzzle / Puzzle Adventure", tr: "Işık Bulmacası / Bulmaca Macerası" },
+    platforms: ["Mobile"],
+    features: [
+      { en: "Guide beams of light to their targets", tr: "Işık huzmelerini hedeflerine yönlendir" },
+      { en: "Rotate mirrors to redirect light through puzzles", tr: "Aynaları döndürerek ışığı bulmacalarda yönlendir" },
+      { en: "Explore city maps and restore landmarks", tr: "Şehir haritalarını keşfet ve simgesel yapıları yeniden aydınlat" },
+      { en: "Earn stars by completing levels and track your progress", tr: "Bölümleri tamamlayarak yıldız kazan ve ilerlemeni takip et" },
+    ],
+    storeLinks: [{ label: "App Store" }, { label: "Google Play" }],
+  },
+  {
     slug: "nublox",
     title: "Nublox",
     tagline: {

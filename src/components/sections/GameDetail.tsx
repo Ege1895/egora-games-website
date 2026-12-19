@@ -168,6 +168,14 @@ export function GameDetail({ game }: { game: Game }) {
           >
             {t.gameDetail.privacyPolicy}
           </a>
+          {game.slug === "keepers-of-light" && (
+            <a
+              href={`/games/${game.slug}/account-deletion/${locale}/`}
+              className="transition-colors hover:text-foreground"
+            >
+              {locale === "en" ? "Account Deletion" : "Hesap Silme"}
+            </a>
+          )}
         </Container>
       </section>
     </main>

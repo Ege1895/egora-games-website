@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Script from "next/script";
-import { Geist, Geist_Mono } from "next/font/google";
+import localFont from "next/font/local";
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
 import { LocaleProvider } from "@/lib/i18n/LocaleContext";
@@ -12,14 +12,22 @@ import "./globals.css";
 // mount-sonrası localStorage okuması ile aynı anahtarı (egora-theme) paylaşır.
 const themeInitScript = `try{var t=localStorage.getItem("egora-theme");if(t==="light")document.documentElement.dataset.theme="light";}catch(e){}`;
 
-const geistSans = Geist({
+const geistSans = localFont({
+  src: [
+    { path: "./fonts/geist-latin.woff2", weight: "100 900" },
+    { path: "./fonts/geist-latin-ext.woff2", weight: "100 900" },
+  ],
   variable: "--font-geist-sans",
-  subsets: ["latin"],
+  display: "swap",
 });
 
-const geistMono = Geist_Mono({
+const geistMono = localFont({
+  src: [
+    { path: "./fonts/geist-mono-latin.woff2", weight: "100 900" },
+    { path: "./fonts/geist-mono-latin-ext.woff2", weight: "100 900" },
+  ],
   variable: "--font-geist-mono",
-  subsets: ["latin"],
+  display: "swap",
 });
 
 export const metadata: Metadata = {

@@ -1,5 +1,6 @@
 import type { MetadataRoute } from "next";
 import { SITE_URL } from "@/lib/constants";
+import { keeperTopics, keeperPath } from "@/lib/keepers-pages";
 import { GAMES } from "@/lib/mock-games";
 import { DOWNLOAD_PATH as EGORACTIVE_DOWNLOAD_PATH } from "@/config/egoractive.mjs";
 
@@ -23,5 +24,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     lastModified: new Date(),
   }));
 
-  return [...staticRoutes, ...gameRoutes];
+  const keeperRoutes = keeperTopics.flatMap(topic =>
+    (["en", "tr"] as const).map(lang => ({ url: SITE_URL + keeperPath(topic, lang) }))
+  );
+  return [...staticRoutes, ...gameRoutes, ...keeperRoutes];
 }
