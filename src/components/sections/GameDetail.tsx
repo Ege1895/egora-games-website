@@ -25,14 +25,14 @@ export function GameDetail({ game }: { game: Game }) {
       <section className="relative border-b border-border">
         <div className={`relative ${game.slug === "keepers-of-light" ? "aspect-[1672/941]" : "aspect-[21/9]"} w-full overflow-hidden bg-background-elevated`}>
           <Image
-            src={game.bannerImage}
+            src={game.slug === "keepers-of-light" ? "/images/games/keepers-of-light/detail-banner.jpg" : game.bannerImage}
             alt={`${game.title} banner`}
             fill
             priority
             sizes="100vw"
             className="object-cover"
           />
-          <div className="absolute inset-0 bg-gradient-to-t from-background via-background/40 to-transparent" />
+          <div className={`absolute inset-0 bg-gradient-to-t from-background to-transparent ${game.slug === "keepers-of-light" ? "via-transparent" : "via-background/40"}`} />
         </div>
 
         <Container className="relative -mt-24 flex flex-col gap-4 pb-12">
