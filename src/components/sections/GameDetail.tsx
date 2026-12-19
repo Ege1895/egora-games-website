@@ -23,7 +23,7 @@ export function GameDetail({ game }: { game: Game }) {
   return (
     <main className="flex flex-1 flex-col">
       <section className="relative border-b border-border">
-        <div className="relative aspect-[21/9] w-full overflow-hidden bg-background-elevated">
+        <div className={`relative ${game.slug === "keepers-of-light" ? "aspect-[1672/941]" : "aspect-[21/9]"} w-full overflow-hidden bg-background-elevated`}>
           <Image
             src={game.bannerImage}
             alt={`${game.title} banner`}
