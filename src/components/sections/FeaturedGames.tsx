@@ -23,7 +23,7 @@ export function FeaturedGames() {
         </Reveal>
 
         <div className="flex flex-col gap-16">
-          {GAMES.map((game, index) => (
+          {GAMES.filter((game) => game.slug !== "the-process").map((game, index) => (
             <Reveal key={game.slug} delay={index * 0.1}>
               <GameShowcaseRow game={game} reverse={index % 2 === 1} />
             </Reveal>
