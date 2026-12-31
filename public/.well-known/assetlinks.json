@@ -1,0 +1,13 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.EgoraGames.KeepersOfLight",
+      "sha256_cert_fingerprints": [
+        "00:1E:ED:88:BC:F1:9E:E6:6B:A7:75:60:1A:32:53:F3:25:31:E3:8C:46:69:E4:55:60:7A:8D:B9:2D:9E:29:90",
+        "2C:2A:D9:2A:D6:46:AD:4F:7F:C6:FA:2F:18:63:9C:C5:C8:BF:6F:DC:78:0C:B7:3C:84:C5:1A:FE:ED:B7:86:EC"
+      ]
+    }
+  }
+]
