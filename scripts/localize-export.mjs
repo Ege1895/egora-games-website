@@ -19,3 +19,9 @@ for (const [slug, topics] of Object.entries(pages)) {
   }
 }
 await copyFile("out/games/keepers-of-light.html", "out/games/keepers-of-light/index.html");
+
+// The address without a language opens the English page, so a short link never ends in a 404.
+for (const topic of pages["keepers-of-light"]) {
+  const path = `out/games/keepers-of-light/${topic}`;
+  await copyFile(`${path}/en.html`, `${path}/index.html`);
+}

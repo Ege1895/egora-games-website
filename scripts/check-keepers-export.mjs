@@ -23,6 +23,11 @@ for (const topic of topics) {
     console.log("OK", path);
   }
 }
+for (const topic of [...topics, "terms"]) {
+  const html = await readFile(`out${base}/${topic}/index.html`, "utf8");
+  assert.ok(html.includes(`rel="canonical" href="https://egoragames.com${base}/${topic}/en/"`));
+  console.log("OK", `${base}/${topic}/`);
+}
 const games = await readFile("out/games.html", "utf8");
 assert.ok(games.includes("Keepers Of Light") && games.includes(`href="${base}"`));
 await access(`out${base}.html`);
