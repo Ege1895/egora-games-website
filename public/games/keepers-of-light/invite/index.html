@@ -54,8 +54,8 @@
   }
   var query = code ? "?ref=" + encodeURIComponent(code) : "";
   var play = "https://play.google.com/store/apps/details?id=com.EgoraGames.KeepersOfLight" + (code ? "&referrer=" + encodeURIComponent(code) : "");
-  // Set the number once the App Store page exists: "https://apps.apple.com/app/id<number>".
-  var appStore = "https://apps.apple.com/us/search?term=Keepers%20Of%20Light";
+  // The page opens once the game is released on the App Store.
+  var appStore = "https://apps.apple.com/app/id6847380691";
   if (isAndroid) {
     find("store").href = play;
     // Chrome opens the game when it is installed and the store page when it is not.
